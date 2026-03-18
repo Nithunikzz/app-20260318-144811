@@ -1,0 +1,8 @@
+# Basic Styling
+body {
+  font-family: Arial, sans-serif;
+}
+#root {
+  max-width: 400px;
+  margin: 0 auto;
+}
